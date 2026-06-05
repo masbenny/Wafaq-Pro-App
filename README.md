@@ -4,7 +4,7 @@ Official Android Application for Wafaq Pro Sacred Geometry Engine.
   <img src="https://kanuragan.my.id/wafaq/wafaq_512.png" width="200px" alt="Wafaq Pro Logo" style="border-radius: 20px; box-shadow: 0 0 25px rgba(241, 196, 15, 0.5);">
 </p>
 
-<h1 align="center">✡️ WAFAQ PRO : SACRED GEOMETRY ENGINE</h1>
+<h1 align="center">⚡️ WAFAQ PRO : SACRED GEOMETRY ENGINE</h1>
 
 <p align="center">
   <strong>Advanced Mathematical Automation for Spiritual Matrices</strong><br>
