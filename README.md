@@ -27,11 +27,11 @@ Official Android Application for Wafaq Pro Sacred Geometry Engine.
 Employs Modulus algorithms to build perfectly balanced grids. Automatically resolves asymmetrical numbers via *Miftah* (Key) and *Jabar* (Remainder) compensation, generating four distinct elemental layouts (Fire, Earth, Air, Water) simultaneously.
 *   **Muthallath (3x3):** Saturn Energy
 *   **Murabba' (4x4):** Jupiter Energy
-*   **Mukhammas (5x5):** Mars Energy *(VIP)*
-*   **Musaddas (6x6):** Sun Energy *(VIP)*
-*   **Musabba' (7x7):** Venus Energy *(VIP)*
-*   **Muthamman (8x8):** Mercury Energy *(VIP)*
-*   **Mutassa' (9x9):** Moon Energy *(VIP)*
+*   **Mukhammas (5x5):** Mars Energy
+*   **Musaddas (6x6):** Sun Energy
+*   **Musabba' (7x7):** Venus Energy
+*   **Muthamman (8x8):** Mercury Energy
+*   **Mutassa' (9x9):** Moon Energy
 
 ### 👼 Angelic Cryptography Extractor
 Deep-level numerical extraction that calculates Guardian Angel (Alwi) ending in *-Ail* and Jinn (Sufli) roots ending in *-Tisy*. The system calculates 8 sacred roles:
@@ -58,7 +58,7 @@ An SVG-rendered astrological engine calculating Ascendant, Sun, and Moon placeme
 
 ## 📥 INSTALLATION FOR ANDROID (.apk)
 1. Click the **[Releases](https://github.com/masbenny/Wafaq-Pro-App/releases)** tab on the right side of this repository.
-2. Download the latest `Wafaq-Pro-vX.X.apk` file from the **Assets** section.
+2. Download the latest `Wafaq-Pro-v1.0.0.apk` file from the **Assets** section.
 3. Open the downloaded file. Go to your phone's Settings and enable **"Install from Unknown Sources"**.
 4. Install the app, log in to sync your VIP tokens, and start generating your sacred matrices.
 
